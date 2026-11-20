@@ -54,6 +54,7 @@
   <project path="external/zlib-ng" name="Lunaris-AOSP/external_zlib-ng" groups="pdk" remote="lunaris" />
   <project path="external/zstd" name="Lunaris-AOSP/external_zstd" groups="pdk" remote="lunaris" />
   <project path="external/skia" name="Lunaris-AOSP/external_skia" groups="pdk" remote="lunaris" />
+  <project path="external/rust/crates/openssl" name="Lunaris-AOSP/external_rust_crates_openssl" groups="pdk" remote="lunaris" />
 
   <project path="frameworks/av" name="Lunaris-AOSP/frameworks_av" groups="pdk,sysui-studio" remote="lunaris" />
   <project path="frameworks/base" name="Lunaris-AOSP/frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="lunaris" />
@@ -89,6 +90,7 @@
   <project path="packages/apps/LMOFreeform" name="Lunaris-AOSP/packages_apps_LMOFreeform" remote="lunaris" />
   <project path="packages/apps/Matlog" name="Lunaris-AOSP/packages_apps_Matlog" remote="lunaris" />
   <project path="packages/apps/LockStyles" name="Lunaris-AOSP/packages_apps_LockStyles" remote="lunaris" />
+  <project path="packages/apps/LunarisMarkup" name="Lunaris-AOSP/packages_apps_LunarisMarkup" remote="lunaris" />
   <project path="packages/apps/Messaging" name="Lunaris-AOSP/packages_apps_Messaging" groups="pdk-fs" remote="lunaris" />
   <project path="packages/apps/OmniStyle" name="Lunaris-AOSP/packages_apps_OmniStyle" remote="lunaris" />
   <project path="packages/apps/Sandbox" name="Lunaris-AOSP/packages_apps_Sandbox" remote="lunaris" />
@@ -115,6 +117,7 @@
   <project path="system/core" name="Lunaris-AOSP/system_core" groups="pdk" remote="lunaris" />
   <project path="system/media" name="Lunaris-AOSP/system_media" groups="pdk" remote="lunaris" />
   <project path="system/sepolicy" name="Lunaris-AOSP/system_sepolicy" groups="pdk" remote="lunaris" />
+  <project path="system/security" name="Lunaris-AOSP/system_security" groups="pdk" remote="lunaris" />
   <project path="system/memory/libmeminfo" name="Lunaris-AOSP/system_memory_libmeminfo" groups="pdk" remote="lunaris" />
   <project path="system/memory/lmkd" name="Lunaris-AOSP/system_memory_lmkd" groups="pdk" remote="lunaris" />
   <project path="system/update_engine" name="Lunaris-AOSP/system_update_engine" groups="pdk" remote="lunaris" />
