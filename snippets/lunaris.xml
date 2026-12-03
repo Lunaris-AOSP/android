@@ -53,6 +53,7 @@
   <project path="external/tensorflow" name="Lunaris-AOSP/external_tensorflow" groups="pdk" remote="lunaris" />
   <project path="external/zlib-ng" name="Lunaris-AOSP/external_zlib-ng" groups="pdk" remote="lunaris" />
   <project path="external/zstd" name="Lunaris-AOSP/external_zstd" groups="pdk" remote="lunaris" />
+  <project path="external/skia" name="Lunaris-AOSP/external_skia" groups="pdk" remote="lunaris" />
 
   <project path="frameworks/av" name="Lunaris-AOSP/frameworks_av" groups="pdk,sysui-studio" remote="lunaris" />
   <project path="frameworks/base" name="Lunaris-AOSP/frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="lunaris" />
@@ -115,6 +116,7 @@
   <project path="system/media" name="Lunaris-AOSP/system_media" groups="pdk" remote="lunaris" />
   <project path="system/sepolicy" name="Lunaris-AOSP/system_sepolicy" groups="pdk" remote="lunaris" />
   <project path="system/memory/libmeminfo" name="Lunaris-AOSP/system_memory_libmeminfo" groups="pdk" remote="lunaris" />
+  <project path="system/memory/lmkd" name="Lunaris-AOSP/system_memory_lmkd" groups="pdk" remote="lunaris" />
   <project path="system/update_engine" name="Lunaris-AOSP/system_update_engine" groups="pdk" remote="lunaris" />
   <project path="system/vold" name="Lunaris-AOSP/system_vold" groups="pdk" remote="lunaris" />
 
